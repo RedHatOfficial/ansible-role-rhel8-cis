@@ -77,6 +77,7 @@ DISA_STIG_RHEL_08_010170: true
 DISA_STIG_RHEL_08_010190: true
 DISA_STIG_RHEL_08_010200: true
 DISA_STIG_RHEL_08_010201: true
+DISA_STIG_RHEL_08_010287: true
 DISA_STIG_RHEL_08_010359: true
 DISA_STIG_RHEL_08_010373: true
 DISA_STIG_RHEL_08_010374: true
@@ -124,6 +125,7 @@ DISA_STIG_RHEL_08_020360: true
 DISA_STIG_RHEL_08_030040: true
 DISA_STIG_RHEL_08_030060: true
 DISA_STIG_RHEL_08_030070: true
+DISA_STIG_RHEL_08_030080: true
 DISA_STIG_RHEL_08_030120: true
 DISA_STIG_RHEL_08_030121: true
 DISA_STIG_RHEL_08_030130: true
@@ -415,6 +417,7 @@ file_ownership_audit_configuration: true
 file_ownership_home_directories: true
 file_ownership_sshd_private_key: true
 file_ownership_sshd_pub_key: true
+file_ownership_var_log_audit_stig: true
 file_permission_user_bash_history: true
 file_permission_user_init_files: true
 file_permissions_at_allow: true
